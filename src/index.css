@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+/* Tailwind 官方排版插件：让 .prose 自动给标题、列表、代码块加样式 */
+@plugin '@tailwindcss/typography';
+
+/* prose-code:* 会连代码块内部的 <code> 一起染色，这里把 pre 里的还原 */
+.prose :where(pre code) {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+}
