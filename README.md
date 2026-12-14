@@ -210,3 +210,4 @@ npm run format    # Prettier 格式化
 | 2026-12-04 | Zustand 迁移（零 props）+ 停止生成与光标 + Markdown 渲染 + 代码高亮与复制 + 删除会话 + 输入法兼容 + 响应式侧栏 |
 
 详细进度、技术债和关键决策见 [PROGRESS.md](./PROGRESS.md)。
+<!---git练习111--->
